@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Web Designer</title>
+   
+</head>
+<style>
+    
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #333;
+    line-height: 1.6;
+}
+
+.header {
+    background: url(wall.jpg) center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.hero-text {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.hero-text h1 {
+    color: #fff;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.hero-text span {
+    color: #fff;
+    font-weight: bold;
+}
+
+.about {
+    display: flex;
+    gap: 30px;
+    padding: 80px 10%;
+    align-items: center;
+    background: #fff;
+}
+
+.about-img img {
+    width: 350px;
+    border-radius: 15px;
+}
+
+.about-content h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.about-content h2 span {
+    color: #e63946;
+}
+
+.about-content p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.signature {
+    width: 120px;
+    margin-top: 10px;
+}
+
+
+.services {
+    padding: 80px 10%;
+    text-align: center;
+    background: #f8f9fa;
+}
+
+.services h2 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.subtitle {
+    color: #777;
+    margin: 10px 0 40px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-card i {
+    font-size: 40px;
+    color: #e63946;
+    margin-bottom: 15px;
+}
+
+.recent-work {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.filter {
+    margin: 20px 0 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.filter span {
+    cursor: pointer;
+    padding: 5px 15px;
+    border-radius: 20px;
+    background: #f2f2f2;
+    font-weight: 500;
+}
+
+.filter span.active {
+    background: #e63946;
+    color: #fff;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+</style>
+<body>
+
+    <header class="header">
+        <nav>
+            <h1 class="logo">Portfolio</h1>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">Work</a></li>
+                <li><a href="#">Resume</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero-text">
+            <h1>I Am <span>Web Designer.</span></h1>
+        </div>
+    </header>
+
+    
+    <section class="about">
+        <div class="about-img">
+            <img src="pih 8.jfif" alt="Selena">
+        </div>
+        <div class="about-content">
+            <h2>Hi There! I'm <span>Revinnaaaa</span></h2>
+            <p>
+                I am a professional web designer from Manchester, America. I create beautiful
+                professional websites using best practice accessibility. I enjoy turning complex
+                problems into simple, beautiful and intuitive interface designs.
+            </p>
+            <p>
+                Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum
+                has been the industry's standard dummy text ever since the 1500s.
+            </p>
+            <img src="tanda-removebg-preview.png" alt="Signature" class="signature">
+        </div>
+    </section>
+
+   
+    <section class="services">
+        <h2>MY SERVICES</h2>
+        <p class="subtitle">Awesome Features</p>
+        <div class="service-grid">
+            <div class="service-card">
+                <i class="ri-code-s-slash-line"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-pc-display" viewBox="0 0 16 16">
+  <path d="M8 1a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1zm1 13.5a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0m2 0a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0M9.5 1a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM9 3.5a.5.5 0 0 0 .5.5h5a.5.5 0 0 0 0-1h-5a.5.5 0 0 0-.5.5M1.5 2A1.5 1.5 0 0 0 0 3.5v7A1.5 1.5 0 0 0 1.5 12H6v2h-.5a.5.5 0 0 0 0 1H7v-4H1.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H7V2z"/>
+</svg>
+                <h3>Developments</h3>
+                <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+            </div>
+            <div class="service-card">
+                <i class="ri-brush-line"></i><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-newspaper" viewBox="0 0 16 16">
+  <path d="M0 2.5A1.5 1.5 0 0 1 1.5 1h11A1.5 1.5 0 0 1 14 2.5v10.528c0 .3-.05.654-.238.972h.738a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 1 1 0v9a1.5 1.5 0 0 1-1.5 1.5H1.497A1.497 1.497 0 0 1 0 13.5zM12 14c.37 0 .654-.211.853-.441.092-.106.147-.279.147-.531V2.5a.5.5 0 0 0-.5-.5h-11a.5.5 0 0 0-.5.5v11c0 .278.223.5.497.5z"/>
+  <path d="M2 3h10v2H2zm0 3h4v3H2zm0 4h4v1H2zm0 2h4v1H2zm5-6h2v1H7zm3 0h2v1h-2zM7 8h2v1H7zm3 0h2v1h-2zm-3 2h2v1H7zm3 0h2v1h-2zm-3 2h2v1H7zm3 0h2v1h-2z"/>
+</svg>
+                
+                <h3>Web Design</h3>
+                <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+            </div>
+            <div class="service-card">
+                <i class="ri-palette-line"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-person-square" viewBox="0 0 16 16">
+  <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+  <path d="M2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zm12 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1v-1c0-1-1-4-6-4s-6 3-6 4v1a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"/>
+</svg>
+                <h3>Branding</h3>
+                <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+            </div>
+            <div class="service-card">
+                <i class="ri-tools-line"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-arrow-down-circle" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.5 4.5a.5.5 0 0 0-1 0v5.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293z"/>
+</svg>
+                <h3>Easy Installation</h3>
+                <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+            </div>
+            <div class="service-card">
+                <i class="ri-device-line"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-tv" viewBox="0 0 16 16">
+  <path d="M2.5 13.5A.5.5 0 0 1 3 13h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5M13.991 3l.024.001a1.5 1.5 0 0 1 .538.143.76.76 0 0 1 .302.254c.067.1.145.277.145.602v5.991l-.001.024a1.5 1.5 0 0 1-.143.538.76.76 0 0 1-.254.302c-.1.067-.277.145-.602.145H2.009l-.024-.001a1.5 1.5 0 0 1-.538-.143.76.76 0 0 1-.302-.254C1.078 10.502 1 10.325 1 10V4.009l.001-.024a1.5 1.5 0 0 1 .143-.538.76.76 0 0 1 .254-.302C1.498 3.078 1.675 3 2 3zM14 2H2C0 2 0 4 0 4v6c0 2 2 2 2 2h12c2 0 2-2 2-2V4c0-2-2-2-2-2"/>
+</svg>
+                <h3>Fully Responsive</h3>
+                <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+            </div>
+            <div class="service-card">
+                <i class="ri-customer-service-2-line"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-person-badge" viewBox="0 0 16 16">
+  <path d="M6.5 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1zM11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+  <path d="M4.5 0A2.5 2.5 0 0 0 2 2.5V14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2.5A2.5 2.5 0 0 0 11.5 0zM3 2.5A1.5 1.5 0 0 1 4.5 1h7A1.5 1.5 0 0 1 13 2.5v10.795a4.2 4.2 0 0 0-.776-.492C11.392 12.387 10.063 12 8 12s-3.392.387-4.224.803a4.2 4.2 0 0 0-.776.492z"/>
+</svg>
+                <h3>Trusted Support</h3>
+                <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="recent-work">
+        <h2>RECENT WORK.</h2>
+        <p class="subtitle">Latest Projects</p>
+        <div class="filter">
+            <span class="active">All</span>
+            <span>Media</span>
+            <span>Illustration</span>
+            <span>Branding</span>
+        </div>
+        <div class="gallery">
+            <img src="pih 1.jfif">
+            <img src="pih 2.jfif">
+            <img src="pih 3.jfif">
+            <img src="pih 4.jfif">
+            <img src="pih 4.jfif">
+            <img src="pih 1.jfif">
+        </div>
+    </section>
+
+
+
+</body>
+</html>
