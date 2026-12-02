@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Revina Aulia Fitri</h1>
-<h3 align="center">A passionate Web developer from IN indonesia, im student from SMK TI Dwiguna</h3>
+<h3 align="center">I am a 12th-grade student at SMK TI Dwiguna, majoring in Software and Game Development (PPLG). At school, I also learn how to develop games, explore various technologies, and understand the latest developments in Artificial Intelligence (AI).</h3>
 
 - 👨‍💻 All of my projects are available at [https://github.com/revinaauliafitri11-lgtm/Portofolio_revina.git](https://github.com/revinaauliafitri11-lgtm/Portofolio_revina.git)
 
